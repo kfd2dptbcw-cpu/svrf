@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Menu } from "lucide-react";
 import { env } from "@/lib/env";
 import type { SearchIndexEntry } from "@/lib/forecast/selectors";
+import { Wordmark } from "@/components/brand/Wordmark";
 import { SpotSearch } from "./SpotSearch";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -22,7 +23,7 @@ export function SiteHeader({ searchIndex }: { searchIndex: SearchIndexEntry[] })
     <header className="sticky top-0 z-40 border-b border-slate-900/5 bg-chalk dark:border-white/5 dark:bg-ink">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6">
         <Link href="/" className="flex shrink-0 items-baseline gap-2" aria-label={`${env.siteName} home`}>
-          <Wordmark />
+          <Wordmark className="text-2xl text-ink dark:text-chalk" />
           <span className="hidden font-mono text-xs tracking-wide text-slate-600 uppercase sm:inline dark:text-slate-400">
             Surf Forecast
           </span>
@@ -81,9 +82,4 @@ export function SiteHeader({ searchIndex }: { searchIndex: SearchIndexEntry[] })
       </div>
     </header>
   );
-}
-
-/** Flat text wordmark. */
-function Wordmark() {
-  return <span className="font-display text-2xl leading-none tracking-tight text-ink dark:text-chalk">SVRF</span>;
 }

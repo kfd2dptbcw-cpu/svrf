@@ -6,6 +6,7 @@ import { getSpotForecast } from "@/lib/forecast/service";
 import { todayKey } from "@/lib/forecast/selectors";
 import { formatSurfRange } from "@/lib/format";
 import { ogFonts } from "@/lib/og-fonts";
+import { OgWordmark } from "@/lib/brand/og";
 
 export const alt = "Surf forecast";
 export const size = { width: 1200, height: 630 };
@@ -64,9 +65,8 @@ export default async function SpotOpengraphImage({ params }: { params: Promise<{
         ) : (
           <div style={{ fontSize: 48 }}>Daily surf forecast</div>
         )}
-        <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-          <div style={{ fontFamily: "Archivo Black", fontSize: 34 }}>SVRF</div>
-          <div style={{ width: 10, height: 30, background: "#FF4E1F" }} />
+        <div style={{ display: "flex", alignItems: "flex-start", gap: 20 }}>
+          <OgWordmark fontSize={34} color="#EFEEE7" />
           <div style={{ fontSize: 26, color: "#CFDBDA" }}>{env.siteName}</div>
         </div>
       </div>

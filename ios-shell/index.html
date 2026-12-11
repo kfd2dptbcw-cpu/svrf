@@ -7,14 +7,14 @@
   <style>
     html, body { height: 100%; margin: 0; background: #0B0D0E; color: #f2f4f5; font-family: -apple-system, system-ui, sans-serif; }
     main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; text-align: center; gap: 1rem; }
-    h1 { margin: 0; font-size: 1.5rem; letter-spacing: 0.04em; }
+    h1 { margin: 0; line-height: 0; }
     p { margin: 0; opacity: 0.7; }
     button { margin-top: 0.5rem; padding: 0.75rem 1.5rem; border: 0; border-radius: 999px; background: #f2f4f5; color: #0B0D0E; font-size: 1rem; }
   </style>
 </head>
 <body>
   <main>
-    <h1>SVRF</h1>
+    <h1 aria-label="SVRF"><svg xmlns="http://www.w3.org/2000/svg" width="120" viewBox="-20 -20 2885 1390" aria-hidden="true">  <path fill="#EFEEE7" d="M667 200V212H460V208Q460 178 438.0 158.0Q416 138 371 138Q327 138 303.5 151.0Q280 164 280 183Q280 210 312.0 223.0Q344 236 415 250Q498 267 551.5 285.5Q605 304 645.0 346.0Q685 388 686 460Q686 582 603.5 641.0Q521 700 383 700Q222 700 132.5 646.0Q43 592 43 455H252Q252 507 279.0 524.5Q306 542 363 542Q405 542 432.5 533.0Q460 524 460 496Q460 471 429.5 458.5Q399 446 330 432Q246 414 191.0 394.5Q136 375 95.0 330.0Q54 285 54 208Q54 95 141.5 41.5Q229 -12 363 -12Q495 -12 580.0 41.5Q665 95 667 200Z M958 688 714 0H950L1088 460H1092L1231 0H1457L1214 688Z M2044 400 2197 688H1949L1827 437H1745V688H1524V0H1945Q2019 0 2071.5 28.5Q2124 57 2150.5 105.5Q2177 154 2177 211Q2177 274 2143.0 325.0Q2109 376 2044 400ZM1890 157H1745V284H1890Q1916 284 1934.0 265.5Q1952 247 1952 220Q1952 193 1934.0 175.0Q1916 157 1890 157Z M2277 0H2833V165H2498V283H2786V441H2498V688H2277Z"/>  <path d="M0 1054.0H826L1086 1270.0L1346 1054.0H2845" fill="none" stroke="#FF4E1F" stroke-width="80"/></svg></h1>
     <p>No connection. Check your signal and try again.</p>
     <button onclick="location.href='https://forecast.svrf.uk'">Retry</button>
   </main>

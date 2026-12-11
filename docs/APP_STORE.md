@@ -69,7 +69,7 @@ Forecast data comes from Vaisala Xweather; attribution is shown in the app foote
 ## Before submitting
 
 - [ ] Paid Apple Developer Program membership (organisation: LYCreative Ltd; needs a D-U-N-S number)
-- [ ] App icon: 1024x1024 PNG, no transparency, no rounded corners (replace the default Capacitor icon in `ios/App/App/Assets.xcassets/AppIcon.appiconset`)
+- [x] App icon: 1024x1024 PNG, no transparency, no rounded corners. `AppIcon-512@2x.png` in `ios/App/App/Assets.xcassets/AppIcon.appiconset` is the SVRF waterline icon, rendered from `public/brand/svrf-icon-square.svg`
 - [ ] Splash image replaced (`Splash.imageset`) with an SVRF one
 - [ ] Screenshots: 6.9-inch iPhone set (and 6.5-inch if Apple still requires it), showing the forecast, a spot page, the widget on a home screen and Surf alerts
 - [ ] Set the bundle ID to your final one and the version/build numbers in Xcode

@@ -3,17 +3,18 @@ import { getActiveRegions } from "@/lib/config";
 import { activeCredits } from "@/lib/attribution";
 import { NativeOnly } from "@/components/alerts/NativeOnly";
 import { DataAttribution } from "./DataAttribution";
-import { env } from "@/lib/env";
+import { SwellLine, Wordmark } from "@/components/brand/Wordmark";
 
 export function SiteFooter() {
   const regions = getActiveRegions();
   const credits = activeCredits();
   return (
-    <footer className="mt-24 border-t border-slate-900/5 dark:border-white/5">
+    <footer className="mt-24">
+      <SwellLine className="text-slate-900/10 dark:text-white/10" at={0.5} size={14} />
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 text-sm sm:px-6 md:grid-cols-3">
         <div>
-          <p className="font-semibold">{env.siteName}</p>
-          <p className="mt-2 max-w-sm text-slate-600 dark:text-slate-400">
+          <Wordmark className="text-3xl text-ink dark:text-chalk" />
+          <p className="mt-4 max-w-sm text-slate-600 dark:text-slate-400">
             Independent surf forecasts for the UK, built on professional weather and ocean models and updated every day.
           </p>
         </div>
