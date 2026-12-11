@@ -43,6 +43,11 @@ const nextConfig: NextConfig = {
         headers: [...securityHeaders, { key: "Content-Security-Policy", value: `frame-ancestors ${embedFrameAncestors}` }],
       },
       {
+        // Read-only public forecast JSON, fetched from the browser by the svrf.uk store's homepage.
+        source: "/api/forecast/:path*",
+        headers: [{ key: "Access-Control-Allow-Origin", value: "*" }, { key: "Access-Control-Allow-Methods", value: "GET" }],
+      },
+      {
         source: "/embed.js",
         headers: [{ key: "Cache-Control", value: "public, max-age=86400" }, { key: "Access-Control-Allow-Origin", value: "*" }],
       },
