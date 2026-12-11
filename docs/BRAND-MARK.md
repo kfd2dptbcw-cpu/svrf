@@ -14,7 +14,7 @@ It's used in two ways:
 | `public/brand/svrf-wordmark-ink.svg` | Wordmark and line, light grounds (text converted to outlines) |
 | `public/brand/svrf-wordmark-chalk.svg` | Wordmark and line, dark grounds |
 | `public/brand/svrf-swell-orange.svg` / `-ink` / `-chalk` | The line on its own, in the original drawing's proportions |
-| `public/brand/svrf-icon.svg` | Rounded icon: favicon, web app icon (`src/app/icon.svg` and `public/icon.svg` are copies) |
+| `public/brand/svrf-icon.svg` | Rounded icon: favicon, web app icon (`src/app/icon.svg` is a copy, served at `/icon.svg`) |
 | `public/brand/svrf-icon-square.svg` | Square icon for platforms that round the corners themselves (iOS, social avatars). The iOS `AppIcon-512@2x.png` is rendered from this |
 
 In code, use `<Wordmark />` and `<SwellLine />` from `src/components/brand/Wordmark.tsx`, and `<OgWordmark />` from `src/lib/brand/og.tsx` in Open Graph images. All of them share the geometry in `src/lib/brand/swell.ts`.

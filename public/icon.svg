@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SVRF">
-  <clipPath id="t"><rect width="64" height="64" rx="12"/></clipPath>
-  <g clip-path="url(#t)">
-  <rect width="64" height="64" fill="#0B0D0E"/>
-  <path d="M0 36H20L32 46L44 36H64V64H0Z" fill="#FF4E1F"/>
-  </g>
-</svg>
