@@ -5,6 +5,7 @@ import { todayKey } from "@/lib/forecast/selectors";
 import { getForecastBundle } from "@/lib/forecast/service";
 import { formatFullDate, formatSurfRange } from "@/lib/format";
 import { ogFonts } from "@/lib/og-fonts";
+import { OgWordmark } from "@/lib/brand/og";
 import { conditionsDetail, pickFeaturedSpots } from "@/lib/social/daily-post";
 
 export const dynamic = "force-dynamic";
@@ -60,10 +61,7 @@ export async function GET(request: NextRequest) {
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", padding: 72, color: CHALK, background: INK }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-            <div style={{ fontFamily: "Archivo Black", fontSize: 56, lineHeight: 1 }}>SVRF</div>
-            <div style={{ width: 14, height: 48, background: FLAG }} />
-          </div>
+          <OgWordmark fontSize={56} color={CHALK} />
           <div style={{ fontSize: 30, color: FOG }}>{formatFullDate(dateKey)}</div>
         </div>
 

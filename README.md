@@ -8,7 +8,7 @@ The surf forecast for [SVRF](https://svrf.uk): a fast, embeddable surf forecast 
 - **JSON configuration.** Add, remove or tune spots without touching code ([docs/CONFIGURATION.md](docs/CONFIGURATION.md)).
 - **Swappable data providers:** Vaisala Xweather (Maritime and Forecasts APIs), Open-Meteo Marine and Weather (Météo-France, ECMWF, NOAA WaveWatch III, UK Met Office UKV) and optional official ADMIRALTY tide predictions.
 - **Resilient.** Requests time out, retry with backoff and respect rate limits. When live data can't be fetched, the last good forecast is shown and clearly labelled.
-- **SVRF brand:** flat "SVRF" wordmark, Ink / Slate / Fog / Seafoam / Chalk with Flag Orange as the single accent, Archivo Black headlines, Inter body and JetBrains Mono data (fonts self-hosted). Dark mode, animated swell and wind arrows, star ratings, an interactive Leaflet map, instant search, filters and favourites.
+- **SVRF brand:** "SVRF" wordmark with the Flag Orange swell line under it ([docs/BRAND-MARK.md](docs/BRAND-MARK.md)), Ink / Slate / Fog / Seafoam / Chalk with Flag Orange as the single accent, Archivo Black headlines, Inter body and JetBrains Mono data (fonts self-hosted). Dark mode, animated swell and wind arrows, star ratings, an interactive Leaflet map, instant search, filters and favourites.
 - **SEO:** metadata, Open Graph images (a dynamic one per spot), JSON-LD structured data, an XML sitemap, robots.txt and friendly URLs such as `/surf/cornwall/fistral`.
 - **Embeddable** iframe widgets with automatic resizing for your existing website.
 - **Social:** a share button on every spot page, and a daily "Best surf today" card posted automatically to Facebook and Instagram after each refresh ([docs/SOCIAL.md](docs/SOCIAL.md)).
